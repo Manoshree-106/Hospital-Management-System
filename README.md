@@ -1,8 +1,8 @@
 # Hospital-Management-System
 
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225040228
+# Name:Manoshree N
+
 
 
 # AIM:
@@ -39,6 +39,7 @@ Defining and organizing functional requirements in a system
 Specifying the context and requirements of a system
 
 → Modeling the basic flow of events in a sina use case.
+<img width="803" height="602" alt="image" src="https://github.com/user-attachments/assets/2a8f06f2-d2ec-4862-9f73-65c6915ed511" />
 
 
 
@@ -59,6 +60,7 @@ Better understand the general overview of the schematics of an application.
 Visually express any specific needs of a system and disseminate that information throughout the business.
 
 Create detailed charts that…
+<img width="801" height="458" alt="image" src="https://github.com/user-attachments/assets/c6513f86-906c-4cea-8f66-86fb1719013d" />
 
 
 
@@ -67,6 +69,7 @@ Create detailed charts that…
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
+<img width="805" height="510" alt="image" src="https://github.com/user-attachments/assets/3957418a-e03f-4a8f-a6a8-4354b1991fb6" />
 
 
 
@@ -78,6 +81,8 @@ Package diagrams are structural diagrams used to show the organization and arran
 organization of the layered architecture within any UML classifier, such as a software system.
 
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
+
+<img width="442" height="996" alt="image" src="https://github.com/user-attachments/assets/cba13eb0-5f75-4fa8-9808-81e289c381f3" />
 
 
 
@@ -97,6 +102,7 @@ Activity diagrams present a number of benefits to users. Consider creating an ac
 Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
+<img width="793" height="495" alt="image" src="https://github.com/user-attachments/assets/3d68b644-c1e0-4720-9aee-437e49e89dad" />
 
 
 
@@ -119,6 +125,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
+<img width="802" height="737" alt="image" src="https://github.com/user-attachments/assets/4dd0e4e8-975d-4f39-9503-87df57500b36" />
 
 
 
